@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.spirale",
   "repo": "NDesumeur/neodex-plugin-spirale",
-  "version": "1.2.0",
-  "sha256": "e64f34fcb6dbe7374d30bd43db57efcfb2f1a69591a9be6a92400ca67e4388de",
-  "approvedAt": "2026-11-25T17:16:46.234Z",
+  "version": "1.2.1",
+  "sha256": "917dad9f189f6302d5f0ef55e90f7c1d97357fae8d3fa81e9bb37cebff30ffdf",
+  "approvedAt": "2026-12-03T13:21:55.788Z",
   "neobase": ">=4.0.0",
-  "signature": "CFM8WxhlgPqC525KbfVdNV3kPY8i9p2YbBIicccj5Prn9zmQ6/Rx+k8/s7Uv/1V8x/Gif7XfpcPrue0brlmsBA=="
+  "signature": "iL3677s+Piwr10UR+awQp78hhipTXZB9eqTOoyOyGPAV1cZn54akchlLvvFtwVd1Vkq+wedggrVTr+LpvobWDw=="
 }
